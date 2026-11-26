@@ -1,7 +1,5 @@
 # ⌨️ Custom Mechanical Macropad — 3D CAD Model
 
-A detailed, multi-part 3D CAD model of a **custom programmable mechanical macropad** (featuring a rotary encoder, OLED display bezel, and custom-sculpted keycaps) designed from scratch in **Onshape** by **Muhammad Taha Adnan** for Hack Club Expedition.
-
 ---
 
 ## 🔗 Live Interactive 3D View (Onshape)
