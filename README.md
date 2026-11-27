@@ -5,20 +5,10 @@ A non-functional visual 3D CAD model of a **custom programmable mechanical macro
 ---
 
 ## 🔗 Live Interactive 3D View (Onshape)
-- **Inspect the 3D Model in Browser:** [Paste your public Onshape share link here]
-
----
-
-## 📸 Build Progress
-
-| Isometric Overview | Rear USB-C & Side Profile | Angled Front View |
-| :---: | :---: | :---: |
-| ![Isometric Overview](Screenshot-1.png) | ![Rear USB-C Profile](Screenshot-2.png) | ![Angled Front View](Screenshot-3.png) |
-
----
+- **Inspect the 3D Model in Browser:** https://cad.onshape.com/documents/d8fa48473ae2ca22dfc33b08/w/aeea69d3bf95fa67da602f09/e/addec7db6598f2198053384b?renderMode=0&uiState=6b09577cb2a442474c44dcaa
 
 ## 📂 Repository Files
-- [`macropad-part-1.step`](macropad-part-1.step) — Exported STEP AP242 3D CAD model from Onshape
+- Exported the first .STEP file from Onshape and uploaded on repository
 - Progress screenshots from isometric, rear, and angled front views
 
 ## 🛠️ Tools Used
